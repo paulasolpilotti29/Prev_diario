@@ -443,7 +443,7 @@ function renderHeatmap(data){
         console.log("Cargando JSON...");
 
         const response =
-            await fetch("./tableconvert (3).json");
+            await fetch("./excel-to-json.json");
 
         if(!response.ok){
             throw new Error("No se encontró el archivo JSON");
